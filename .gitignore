@@ -1,0 +1,14 @@
+.gradle/
+build/
+app/build/
+local.properties
+# Clave de firma: NUNCA subirla
+keystore/
+*.jks
+*.keystore
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
